@@ -1,220 +1,626 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nidhi Mishra - Data Scientist</title>
-    <style>
-        body {
-            font-family: 'Arial', sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
-            line-height: 1.6;
-        }
-        header {
-            background: linear-gradient(to right, #4CAF50, #45A049);
-            color: white;
-            text-align: center;
-            padding: 2em 0;
-            animation: fadeInDown 2s ease-out;
-        }
-        nav {
-            display: flex;
-            justify-content: center;
-            background: #333;
-            animation: fadeIn 2s ease-out;
-            padding: 0.5em;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-        nav a {
-            color: white;
-            padding: 14px 20px;
-            text-decoration: none;
-            text-align: center;
-            transition: background-color 0.3s ease-in-out;
-        }
-        nav a:hover {
-            background-color: #ddd;
-            color: black;
-        }
-        .container {
-            padding: 20px;
-            max-width: 1100px;
-            margin: auto;
-        }
-        .section {
-            margin: 20px 0;
-            padding: 20px;
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-            animation: fadeInUp 1.5s ease-out;
-        }
-        .section h2 {
-            border-bottom: 2px solid #4CAF50;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-        }
-        footer {
-            text-align: center;
-            padding: 10px 0;
-            background-color: #4CAF50;
-            color: white;
-            position: fixed;
-            width: 100%;
-            bottom: 0;
-            animation: fadeInUp 2s ease-out;
-        }
-        @keyframes fadeInDown {
-            from {
-                opacity: 0;
-                transform: translateY(-50px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-            }
-            to {
-                opacity: 1;
-            }
-        }
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(50px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        @keyframes slideIn {
-            from {
-                opacity: 0;
-                transform: translateX(-100%);
-            }
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-        nav a {
-            animation: slideIn 1.5s ease-out;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nidhi Mishra</title>
+<meta name="claude:search" content="A personal academic homepage for a PhD researcher in multi-modal AI and human-computer interaction, in a sober white layout with serif headings. Under the portrait and bio, an animated fine-line figure shows text, image and audio flowing into one model output, with a small slider for how much the modalities disagree. Visitors read news, research themes, a publication list they can filter and cite with BibTeX, a career timeline, teaching and contact details, and can download a CV.">
+<meta name="description" content="Nidhi Mishra is a PhD researcher in multi-modal AI and human-AI interaction at the Karlsruhe Institute of Technology (KIT) and a visiting researcher at IBM Research.">
+<meta property="og:title" content="Nidhi Mishra">
+<meta property="og:description" content="PhD researcher in multi-modal AI and human-AI interaction at the Karlsruhe Institute of Technology.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://nidhimishra.github.io/">
+<meta property="og:image" content="https://nidhimishra.github.io/img/nidhi-mishra.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://nidhimishra.github.io/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Nidhi Mishra","url":"https://nidhimishra.github.io/","image":"https://nidhimishra.github.io/img/nidhi-mishra.jpg","email":"mailto:nidhi.mishra@kit.edu","jobTitle":"PhD researcher and research associate","affiliation":[{"@type":"ResearchOrganization","name":"Karlsruhe Service Research Institute (KSRI), Karlsruhe Institute of Technology"},{"@type":"ResearchOrganization","name":"IBM Research"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Bern"},{"@type":"CollegeOrUniversity","name":"Indian Institute of Information Technology, Allahabad"}],"knowsAbout":["Multi-modal AI","Human-AI interaction","Appropriate reliance on AI","Explainable AI","Interactive machine learning","Social robotics"],"sameAs":["https://scholar.google.com/citations?user=j0WOPWcAAAAJ","https://www.linkedin.com/in/nidhimishra/","https://github.com/NidhiMishra","https://dsi.win.kit.edu/team_1089.php"]}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f4a96'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' font-weight='700' fill='%23fff'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+/* VOICE formal academic profile, quiet and exact, like a well-set faculty page or CV
+   IDEA a printed CV, with section names in a left margin and content in one measured column
+   PICTURE the portrait beside the name, and one fine-line figure in Research drawn like a figure in a paper
+   COLOUR white ground, near-black ink, grey rules, one sober blue #1f4a96 for links and small marks
+   TYPE Source Serif 4 600 for the name and headings, Inter for text
+   LAYOUT intro with portrait left and bio right; then sections as a two-column grid of label and content; one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#17191e,#e8e8e5);--mute:light-dark(#5b606b,#a4a8b1);--rule:light-dark(#e2e4e9,#2b2f37);--acc:light-dark(#1f4a96,#9db8ee);--soft:light-dark(#f5f6f8,#1a1d22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.01em;line-height:1.2;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(5vw,20px,env(safe-area-inset-left,0px));padding-right:max(5vw,20px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:12px;top:-80px;z-index:20;background:var(--acc);color:#fff;padding:10px 16px;border-radius:4px;text-decoration:none}
+.skip:focus{top:12px}
+.sec{padding-block:clamp(40px,5vw,64px);border-top:1px solid var(--rule)}
+.sgrid{display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(24px,4vw,48px)}
+.sgrid>h2{font-size:24px;padding-top:2px}
+.muted{color:var(--mute)}
+@media(max-width:760px){.sgrid{grid-template-columns:minmax(0,1fr);gap:18px}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@supports (animation-timeline:view()){.lead,.nlist li,.two>div,.earlier,.kv>div,.year,.xl li,.grid2>div,.cl,.cnote{animation:rise linear both;animation-timeline:view();animation-range:entry 0px entry 160px}}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media print{.top,.skip,.tabs,.acts,.bibbox,.copy,.btns{display:none!important}.sec{padding-block:18px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header>
-    <h1>Nidhi Mishra</h1>
-    <p>Data Scientist | AI Specialist | Research Engineer</p>
+<style>
+.top{background:color-mix(in srgb,var(--bg) 94%,transparent);border-bottom:1px solid var(--rule)}
+.nav{display:flex;align-items:center;gap:16px;min-height:60px}
+.me{font:600 19px "Source Serif 4",Georgia,serif;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
+.links{position:relative;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;color:var(--mute);text-decoration:none;font-size:15px;padding:18px 8px 16px;transition:color .25s}
+.links a:hover{color:var(--ink)}
+.links a.on{color:var(--ink)}
+.nbar{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--acc);pointer-events:none;transition:transform .5s cubic-bezier(.2,.7,.2,1),width .5s cubic-bezier(.2,.7,.2,1)}
+@media(min-width:900px){.top{position:sticky;top:0;z-index:5;backdrop-filter:saturate(1.4) blur(8px)}}
+@media(max-width:700px){.nav{flex-wrap:wrap;gap:0;padding-top:12px}.me{width:100%}.links{margin-inline:-8px}.links a{padding:10px 8px 12px}}
+</style>
+<header class="top">
+  <nav class="wrap nav" aria-label="Sections">
+    <a class="me" href="#main">Nidhi Mishra</a>
+    <div class="links">
+      <a href="#news">News</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+      <span class="nbar" aria-hidden="true"></span>
+    </div>
+  </nav>
 </header>
 
-<nav>
-    <a href="#about">About Me</a>
-    <a href="#skills">Skills</a>
-    <a href="#experience">Experience</a>
-    <a href="#education">Education</a>
-    <a href="#publications">Publications</a>
-    <a href="#contact">Contact</a>
-</nav>
+<style>
+.intro{padding-block:clamp(40px,6vw,80px) clamp(40px,5vw,64px)}
+.igrid{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.portrait{display:block;width:100%;height:auto;border-radius:6px;background:var(--soft)}
+.intro h1{font-size:clamp(36px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em}
+.role{font-size:18px;font-weight:500;margin:14px 0 4px}
+.aff{color:var(--mute);margin:0;font-size:15px}
+.bio{margin-top:22px;max-width:66ch;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.btns a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:4px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
+.btns a{transition:border-color .2s,background-color .2s}
+.btns a:hover{border-color:var(--ink)}
+.portrait,.intro h1,.role,.aff,.bio,.btns,.lead-fig{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.intro h1{animation-delay:.06s}.role{animation-delay:.12s}.aff{animation-delay:.16s}.bio{animation-delay:.22s}.btns{animation-delay:.3s}.lead-fig{animation-delay:.42s}
+.figure.lead-fig{margin:clamp(36px,5vw,56px) 0 0}
+.fctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 32px;margin-top:12px}
+.cap{margin:0;font-size:14px;color:var(--mute);flex:1 1 380px;max-width:72ch}
+.ctl{display:flex;align-items:center;gap:12px;flex:none}
+.ctl label{font-size:14px;color:var(--mute)}
+.ctl input{-webkit-appearance:none;appearance:none;width:170px;height:40px;background:transparent;cursor:pointer;margin:0;--v:100%}
+.ctl input::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--acc) var(--v),var(--rule) var(--v))}
+.ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--acc);border:2px solid var(--soft);margin-top:-6px}
+.ctl input::-moz-range-track{height:2px;background:var(--rule)}
+.ctl input::-moz-range-progress{height:2px;background:var(--acc)}
+.ctl input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--acc);border:2px solid var(--soft)}
+.ctl output{font-size:14px;font-variant-numeric:tabular-nums;min-width:2.8em}
+.replay{background:none;border:0;padding:6px 0;font:500 14px Inter,system-ui,sans-serif;color:var(--acc);cursor:pointer}
+.btns a.main{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#121417)}
+@media(max-width:760px){.igrid{grid-template-columns:minmax(0,1fr)}.portrait{max-width:200px}}
+</style>
+<main id="main">
+<section class="wrap intro" aria-label="Introduction">
+  <div class="igrid">
+    <img class="portrait" src="img/nidhi-mishra.jpg" width="640" height="799" alt="Portrait of Nidhi Mishra" decoding="async">
+    <div>
+      <h1>Nidhi Mishra</h1>
+      <p class="role">PhD researcher in multi-modal AI and human-AI interaction</p>
+      <p class="aff">Karlsruhe Service Research Institute (KSRI), Karlsruhe Institute of Technology</p>
+      <p class="aff">Visiting researcher, IBM Research, Yorktown Heights, New York</p>
+      <div class="bio">
+        <p>I am a PhD researcher in the Digital Service Innovation group at the Karlsruhe Service Research Institute of the Karlsruhe Institute of Technology. My dissertation investigates multi-modal AI systems from two perspectives, how models handle mismatch and disagreement between modalities, and how people rely on multi-modal AI advice when they make decisions.</p>
+        <p>Before the PhD, I worked as a Data and AI Specialist at Kyndryl in Switzerland and spent four years as a research engineer at Nanyang Technological University in Singapore, building natural language understanding for the humanoid social robot Nadine and running user studies in nursing homes, offices and job interviews.</p>
+      </div>
+      <div class="btns">
+        <a class="main" href="mailto:nidhi.mishra@kit.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=j0WOPWcAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/nidhimishra/">LinkedIn</a>
+        <a href="https://github.com/NidhiMishra">GitHub</a>
+        <a href="Nidhi_Mishra_CV.pdf">CV (PDF)</a>
+      </div>
+    </div>
+  </div>
+  <figure class="figure lead-fig">
+    <div class="fig" id="fig" role="img" aria-label="Animated diagram. Text, image and audio inputs flow into a model, which produces one output that leads to a human decision. Part of the image input moves in and out of disagreement with the other inputs, and a ring around the output shows the model's confidence."><canvas></canvas></div>
+    <div class="fctl">
+      <p class="cap">A multi-modal model combines text, image and audio into one output that a person acts on. My dissertation investigates what happens when one modality disagrees with the others, inside the model and in how people rely on its output.</p>
+      <div class="ctl"><label for="dis">Disagreement</label><input type="range" id="dis" min="0" max="100" value="100"><output id="disv" for="dis">100%</output><button type="button" id="again" class="replay" hidden>Replay</button></div>
+    </div>
+  </figure>
+</section>
 
-<div class="container">
-    <section id="about" class="section">
-        <h2>About Me</h2>
-        <p>I am a Data Scientist and AI Specialist with extensive experience in machine learning, natural language processing, and software development. My work focuses on developing innovative solutions and driving product advancements in AI and data-related modules.</p>
-    </section>
+<style>
+.nlist{list-style:none;margin:0;padding:0}
+.nlist li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:2px 20px;padding:10px 0;border-top:1px solid var(--rule)}
+.nlist li:first-child{border-top:0;padding-top:2px}
+.nd{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.nlist p{margin:0;max-width:68ch}
+@media(max-width:460px){.nlist li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="news">
+  <div class="wrap sgrid">
+    <h2>News</h2>
+    <ol class="nlist">
+      <li><span class="nd">2026</span><p>Reviewing papers for ACM CHI 2027 and ACM FAccT 2027.</p></li>
+      <li><span class="nd">Dec 2025</span><p>Paper on real-time validation of ESG initiatives with social-media analytics at <a href="https://doi.org/10.5445/IR/1000185981">ICIS 2025</a> in Nashville.</p></li>
+      <li><span class="nd">Summer 2025</span><p>Taught generative AI applications and adoption in the KIT course Artificial Intelligence in Service Systems.</p></li>
+      <li><span class="nd">Sep 2024</span><p>Paper with a framework for comparing explainability techniques at <a href="https://doi.org/10.1109/CBI62504.2024.00018">IEEE CBI 2024</a> in Vienna.</p></li>
+      <li><span class="nd">May 2024</span><p>Joined the Karlsruhe Service Research Institute at KIT as a research associate and PhD researcher.</p></li>
+      <li><span class="nd">Jan 2024</span><p>Completed the MSc in Computer Science at the Universities of Bern, Neuchâtel and Fribourg.</p></li>
+    </ol>
+  </div>
+</section>
 
-    <section id="skills" class="section">
-        <h2>Skills</h2>
-        <ul>
-            <li><strong>Programming:</strong> Python, C++, Java, SQL, JavaScript (Node.js), HTML, CSS</li>
-            <li><strong>Machine Learning:</strong> Deep Learning, NLP, Reinforcement Learning, CNNs, RNNs, SVMs, Decision Trees, Clustering Algorithms</li>
-            <li><strong>Software:</strong> TensorFlow, Keras, PyTorch, scikit-learn, NLTK, Spacy, Gensim, MySQL, PostgreSQL, MongoDB, AWS, GCP, Git, GitHub, Node.js, REST APIs, MVC Frameworks, GNU/Linux Systems</li>
+<style>
+.lead{font-size:17px;max-width:66ch}
+.figure{margin:22px 0 36px;padding:22px 24px 16px;background:var(--soft);border-radius:6px}
+.fig{position:relative;height:190px}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fig text{font:13px Inter,system-ui,sans-serif;fill:var(--mute)}
+.fig text.ink{fill:var(--ink);font-weight:500}
+.fig text.acc{fill:var(--acc)}
+.fig .m{fill:var(--ink)}
+.fig .a{fill:var(--acc)}
+.fig .ln{fill:none;stroke:var(--mute);stroke-width:1.2}
+.figure figcaption{font-size:14px;color:var(--mute);margin-top:14px;max-width:72ch}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,44px)}
+.two h3,.earlier h3,.kv h3{font-size:19px;margin-bottom:8px}
+.two p{margin:0}
+.earlier{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,40px);align-items:start;margin-top:40px;padding-top:36px;border-top:1px solid var(--rule)}
+.earlier figure{margin:0}
+.earlier img{display:block;width:100%;height:auto;border-radius:6px}
+.earlier figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,44px);margin-top:40px;padding-top:36px;border-top:1px solid var(--rule)}
+.kv p{margin:0;color:var(--mute)}
+@media(max-width:640px){.two,.earlier,.kv{grid-template-columns:minmax(0,1fr)}.fig{height:170px}.figure{padding:16px 14px 12px}}
+</style>
+<section class="sec" id="research">
+  <div class="wrap sgrid">
+    <h2>Research</h2>
+    <div>
+      <p class="lead">My PhD follows multi-modal AI from the model to the person who acts on its output.</p>
+      <div class="two">
+        <div>
+          <h3>Model perspective</h3>
+          <p>Multi-modal models combine text, images and other signals that do not always agree. I investigate how models behave under modality mismatch and uneven input quality, and how their reliability can be controlled at inference time.</p>
+        </div>
+        <div>
+          <h3>Interaction perspective</h3>
+          <p>In online behavioural experiments, I investigate how people use AI advice that draws on several modalities, and how information about each modality shapes appropriate reliance and confidence.</p>
+        </div>
+      </div>
+      <div class="earlier">
+        <figure>
+          <img src="img/ro-man-2019-talk.jpg" width="1100" height="793" loading="lazy" alt="Nidhi Mishra speaking at a podium marked IEEE RO-MAN 2019">
+          <figcaption>Presenting at IEEE RO-MAN 2019 in New Delhi</figcaption>
+        </figure>
+        <div>
+          <h3>Earlier work in social robotics</h3>
+          <p>At Nanyang Technological University, I worked on the humanoid robot Nadine, with field studies in elderly care, workplaces and job interviews, and on emotional virtual characters in VR. The elderly care study received the Best Paper Award at HCI International 2022.</p>
+        </div>
+      </div>
+      <div class="kv">
+        <div>
+          <h3>Research interests</h3>
+          <p>Multi-modal AI, human-AI interaction, appropriate reliance, explainability, interactive machine learning, social robotics</p>
+        </div>
+        <div>
+          <h3>Methods and tools</h3>
+          <p>Online behavioural experiments, vision-language models, natural language processing, computer vision, visual analytics, Python, PyTorch, TensorFlow, scikit-learn, SQL</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.phead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin-bottom:8px}
+.phead p{margin:0;color:var(--mute)}
+.tabs{display:flex;flex-wrap:wrap;gap:0 18px;margin-bottom:6px;border-bottom:1px solid var(--rule)}
+.tab{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 0;min-height:44px;font:500 15px Inter,system-ui,sans-serif;color:var(--mute);cursor:pointer;transition:color .25s,border-color .25s}
+.tab:hover{color:var(--ink)}
+.tab[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--acc)}
+.tab .n{font-size:13px;margin-left:4px;font-variant-numeric:tabular-nums;color:var(--mute)}
+.year{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--rule)}
+.yr{font-size:20px;color:var(--mute);font-variant-numeric:tabular-nums;line-height:1.35}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.plist li{display:grid;gap:2px;max-width:76ch}
+.pt{font-weight:600;color:var(--ink);text-decoration:none;font-size:16.5px;line-height:1.45}
+.pt:hover{color:var(--acc);text-decoration:underline}
+.au{color:var(--mute);font-size:15px}
+.au b{color:var(--ink);font-weight:600}
+.ve{font-size:15px;color:var(--mute)}
+.award{display:block;color:var(--acc);font-weight:600;font-size:14px;font-style:normal}
+.acts{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:2px}
+.act{background:none;border:0;padding:6px 0;min-height:32px;font:500 14px Inter,system-ui,sans-serif;color:var(--acc);cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
+.act:hover{text-decoration-color:currentColor}
+.act[aria-expanded=true]{color:var(--ink)}
+.bibbox{margin-top:6px;background:var(--soft);border:1px solid var(--rule);border-radius:4px;padding:12px 14px;display:grid;gap:6px;justify-items:start}
+.bibbox pre{margin:0;max-width:100%;overflow-x:auto;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+@media(max-width:520px){.year{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style>
+<section class="sec" id="publications">
+  <div class="wrap sgrid">
+    <h2>Publications</h2>
+    <div>
+      <div class="phead"><p><span id="ptotal">15</span> peer-reviewed papers, articles and chapters. Citation counts are on <a href="https://scholar.google.com/citations?user=j0WOPWcAAAAJ&amp;hl=en">Google Scholar</a>.</p></div>
+      <div class="tabs" role="group" aria-label="Filter publications by topic">
+        <button class="tab" type="button" data-f="all" aria-pressed="true">All<span class="n"></span></button>
+        <button class="tab" type="button" data-f="ais" aria-pressed="false">AI in organisations<span class="n"></span></button>
+        <button class="tab" type="button" data-f="rob" aria-pressed="false">Social robots<span class="n"></span></button>
+        <button class="tab" type="button" data-f="vr" aria-pressed="false">Virtual humans and VR<span class="n"></span></button>
+      </div>
+      <div class="year"><h3 class="yr">2025</h3><ol class="plist">
+      <li data-t="ais"><a class="pt" href="https://doi.org/10.5445/IR/1000185981">Bridging Corporate Claims and Public Perception: Real-Time Validation of ESG Initiatives with Social-Media Analytics</a><span class="au"><b>N. Mishra</b>, M. Diener, D. Heinz, P. Spitzer, P. Cudré-Mauroux</span><span class="ve"><i>International Conference on Information Systems (ICIS 2025)</i>, Nashville</span></li>
+    </ol></div>
+
+    <div class="year"><h3 class="yr">2024</h3><ol class="plist">
+      <li data-t="ais"><a class="pt" href="https://doi.org/10.1109/CBI62504.2024.00018">Explainability in AI-Based Applications: A Framework for Comparing Different Techniques</a><span class="au">A. Grobrügge*, <b>N. Mishra*</b>, J. Jakubik, G. Satzger</span><span class="ve"><i>IEEE International Conference on Business Informatics (CBI 2024)</i>, Vienna. *Equal contribution</span></li>
+    </ol></div>
+
+    <div class="year"><h3 class="yr">2022</h3><ol class="plist">
+      <li data-t="rob vr"><a class="pt" href="https://doi.org/10.1016/j.vrih.2022.08.003">Uncanny Valley for Interactive Social Agents: An Experimental Study</a><span class="au"><b>N. Mishra</b>, M. Ramanathan, G. Tulsulkar, N. Magnenat Thalmann</span><span class="ve"><i>Virtual Reality &amp; Intelligent Hardware</i>, 4(5)</span></li>
+      <li data-t="rob"><a class="pt" href="https://doi.org/10.1007/978-3-031-05654-3_3">Nadine Robot in Elderly Care Simulation Recreational Activity: Using Computer Vision and Observations for Analysis</a><span class="au"><b>N. Mishra</b>, G. Tulsulkar, N. Magnenat Thalmann</span><span class="ve"><i>HCI International 2022, Human Aspects of IT for the Aged Population</i> <span class="award">Best Paper Award</span></span></li>
+      <li data-t="rob vr"><a class="pt" href="https://doi.org/10.1007/978-3-031-05409-9_34">Social Robots and Digital Humans as Job Interviewers: A Study of Human Reactions Towards a More Naturalistic Interaction</a><span class="au">E. Baka, <b>N. Mishra</b>, E. Sylligardos, N. Magnenat Thalmann</span><span class="ve"><i>HCI International 2022</i></span></li>
+    </ol></div>
+
+    <div class="year"><h3 class="yr">2021</h3><ol class="plist">
+      <li data-t="rob"><a class="pt" href="https://doi.org/10.1007/s00371-021-02242-y">Can a Humanoid Social Robot Stimulate the Interactivity of Cognitively Impaired Elderly? A Thorough Study Based on Computer Vision Methods</a><span class="au">G. Tulsulkar, <b>N. Mishra</b>, N. Magnenat Thalmann, H. E. Lim, M. P. Lee, S. K. Cheng</span><span class="ve"><i>The Visual Computer</i>, 37(12)</span></li>
+      <li data-t="rob"><a class="pt" href="https://doi.org/10.1007/978-3-030-89029-2_38">Does Elderly Enjoy Playing Bingo with a Robot? A Case Study with the Humanoid Robot Nadine</a><span class="au"><b>N. Mishra</b>, G. Tulsulkar, H. Li, N. Magnenat Thalmann, L. H. Er, L. M. Ping, C. S. Khoong</span><span class="ve"><i>Computer Graphics International (CGI 2021)</i></span></li>
+      <li data-t="rob"><a class="pt" href="https://doi.org/10.1007/978-3-030-90525-5_10">Nadine the Social Robot: Three Case Studies in Everyday Life</a><span class="au">N. Magnenat Thalmann, <b>N. Mishra</b>, G. Tulsulkar</span><span class="ve"><i>International Conference on Social Robotics (ICSR 2021)</i>, Singapore</span></li>
+      <li data-t="rob"><a class="pt" href="https://doi.org/10.1007/978-3-030-71002-6_15">Exploring Potential and Acceptance of Socially Intelligent Robot</a><span class="au"><b>N. Mishra</b>, E. Baka, N. Magnenat Thalmann</span><span class="ve">Chapter in <i>Intelligent Scene Modeling and Human-Computer Interaction</i>, Springer</span></li>
+      <li data-t="vr"><a class="pt" href="https://doi.org/10.1002/cav.2008">Enhancing Emotional Experience by Building Emotional Virtual Characters in VR Volleyball Games</a><span class="au">Z. Bai, N. Yao, <b>N. Mishra</b>, H. Chen, H. Wang, N. Magnenat Thalmann</span><span class="ve"><i>Computer Animation and Virtual Worlds</i>, 32(3–4)</span></li>
+      <li data-t="vr"><a class="pt" href="https://doi.org/10.1109/RO-MAN50785.2021.9515443">A Behavior Model for Improving Realism in a VR Team Sport</a><span class="au">N. Jain, <b>N. Mishra</b>, N. Magnenat Thalmann</span><span class="ve"><i>IEEE International Conference on Robot and Human Interactive Communication (RO-MAN 2021)</i></span></li>
+      <li data-t="vr"><a class="pt" href="https://doi.org/10.1109/VRW52623.2021.00111">Play with Emotional Characters: Improving User Emotional Experience by a Data-Driven Approach in VR Volleyball Games</a><span class="au">Z. Bai, N. Yao, <b>N. Mishra</b>, H. Chen, H. Wang, N. Magnenat Thalmann</span><span class="ve"><i>IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW 2021)</i>, Lisbon</span></li>
+    </ol></div>
+
+    <div class="year"><h3 class="yr">2019</h3><ol class="plist">
+      <li data-t="rob"><a class="pt" href="https://doi.org/10.1109/RO-MAN46459.2019.8956349">Can a Humanoid Robot Be Part of the Organizational Workforce? A User Study Leveraging Sentiment Analysis</a><span class="au"><b>N. Mishra</b>, M. Ramanathan, R. Satapathy, E. Cambria, N. Magnenat Thalmann</span><span class="ve"><i>IEEE International Conference on Robot and Human Interactive Communication (RO-MAN 2019)</i>, New Delhi</span></li>
+      <li data-t="rob"><a class="pt" href="https://doi.org/10.1007/978-3-030-22514-8_20">“Am I Talking to a Human or a Robot?”: A Preliminary Study of Human’s Perception in Human-Humanoid Interaction and Its Effects in Cognitive and Emotional States</a><span class="au">E. Baka, A. Vishwanath, <b>N. Mishra</b>, G. Vleioras, N. Magnenat Thalmann</span><span class="ve"><i>Computer Graphics International (CGI 2019)</i>, Calgary</span></li>
+      <li data-t="rob"><a class="pt" href="https://doi.org/10.1007/978-3-030-22514-8_49">Nadine Humanoid Social Robotics Platform</a><span class="au">M. Ramanathan, <b>N. Mishra</b>, N. Magnenat Thalmann</span><span class="ve"><i>Computer Graphics International (CGI 2019)</i>, Calgary</span></li>
+    </ol></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{--lab:84px;position:relative;margin:0 0 30px;padding-top:24px}
+.trow{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);align-items:center;height:34px}
+.tk{font-size:13px;color:var(--mute)}
+.track{position:relative;height:24px}
+.seg{position:absolute;top:0;height:24px;border-radius:3px;display:flex;align-items:center}
+.seg i{font-style:normal;font-size:12.5px;white-space:nowrap;overflow:hidden;padding:0 8px;width:100%}
+.res{background:var(--acc);color:light-dark(#fff,#121417)}
+.edu{background:color-mix(in srgb,var(--acc) 13%,var(--bg));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--acc) 45%,transparent)}
+.ind{background:color-mix(in srgb,var(--ink) 13%,var(--bg))}
+.edu.fut{background:linear-gradient(90deg,color-mix(in srgb,var(--acc) 13%,var(--bg)) var(--cut),transparent var(--cut)),repeating-linear-gradient(135deg,color-mix(in srgb,var(--acc) 24%,transparent) 0 4px,transparent 4px 8px)}
+.axis{height:26px}
+.axis .track{height:26px;border-top:1px solid var(--rule)}
+.tick{position:absolute;top:6px;transform:translateX(-50%);font-size:12.5px;color:var(--mute);font-variant-numeric:tabular-nums}
+.nowl{position:absolute;top:0;bottom:26px;left:calc(var(--lab) + (100% - var(--lab)) * var(--p));border-left:1px dashed var(--ink);opacity:.55}
+.nowl span{position:absolute;top:0;right:6px;font-size:12.5px;line-height:1}
+@supports (animation-timeline:view()){.tl{view-timeline-name:--tl}.seg{animation:wipe linear both;animation-timeline:--tl;animation-range:entry calc(var(--d) * 60%) cover calc(18% + var(--d) * 24%)}.nowl{animation:fade linear both;animation-timeline:--tl;animation-range:cover 28% cover 42%}}
+.tl.rvt .seg{clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d) * .7s)}
+.tl.rvt.in .seg{clip-path:inset(0 0 0 0)}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes fade{from{opacity:0}}
+@media(max-width:600px){.tl{--lab:68px}}
+.xp h3{font-size:19px;margin-bottom:6px}
+.xp+.xp{margin-top:36px}
+.xl{list-style:none;margin:0;padding:0}
+.xl li{display:grid;grid-template-columns:8.4em minmax(0,1fr);gap:2px 20px;padding:14px 0;border-top:1px solid var(--rule)}
+.yrs{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums;font-size:15px;padding-top:1px}
+.xl b{display:block;font-weight:600}
+.xl .org{display:block}
+.xl .d{display:block;color:var(--mute);font-size:15px;margin-top:2px;max-width:66ch}
+@media(max-width:460px){.xl li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="experience">
+  <div class="wrap sgrid">
+    <h2>Experience</h2>
+    <div>
+      <div class="tl" id="tl" aria-hidden="true"></div>
+      <div class="xp">
+        <ul class="xl">
+          <li><span class="yrs">2024 – present</span><span><b>PhD researcher and research associate</b><span class="org">Karlsruhe Service Research Institute, KIT, Karlsruhe</span><span class="d">Research on multi-modal AI systems and human-AI interaction, teaching and thesis supervision in the Digital Service Innovation group.</span></span></li>
+          <li><span class="yrs">2024 – present</span><span><b>Visiting researcher</b><span class="org">IBM Research, Yorktown Heights, New York</span></span></li>
+          <li><span class="yrs">2022 – 2024</span><span><b>Data and AI Specialist</b><span class="org">Kyndryl, Switzerland</span><span class="d">Designed and developed AI and data modules, applying machine learning and NLP to product integration.</span></span></li>
+          <li><span class="yrs">2017 – 2021</span><span><b>Research engineer</b><span class="org">Institute for Media Innovation, Nanyang Technological University, Singapore</span><span class="d">Built natural language understanding for the humanoid social robot Nadine and ran user studies on human-robot interaction.</span></span></li>
+          <li><span class="yrs">2016 – 2017</span><span><b>Software developer</b><span class="org">Shyplite (Simba Logistics), Delhi</span><span class="d">Built back-end components in Node.js and integrated third-party web services.</span></span></li>
+          <li><span class="yrs">2015 – 2016</span><span><b>Research assistant</b><span class="org">Temasek Laboratories, Nanyang Technological University, Singapore</span><span class="d">Sentence unit detection from text features with conditional random fields.</span></span></li>
         </ul>
-    </section>
-
-    <section id="experience" class="section">
-        <h2>Experience</h2>
-        <h3>Kyndryl | Data and AI Specialist</h3>
-        <p>April 2022 – Feb 2024 | Switzerland</p>
-        <ul>
-            <li>Designed and developed AI and Data-related modules, driving product advancements.</li>
-            <li>Enhanced product integration through innovative ML algorithms and NLP techniques.</li>
-            <li>Contributed to code quality and data security standards through regular reviews.</li>
-            <li>Incorporated the latest AI and ML trends into actionable product improvements.</li>
+      </div>
+      <div class="xp">
+        <h3>Education</h3>
+        <ul class="xl">
+          <li><span class="yrs">2024 – 2027</span><span><b>PhD candidate</b><span class="org">Karlsruhe Institute of Technology</span><span class="d">Dissertation on multi-modal AI systems, from modality disagreement to human reliance. Expected completion in 2027.</span></span></li>
+          <li><span class="yrs">2021 – 2024</span><span><b>MSc in Computer Science, data science</b><span class="org">Swiss Joint Master, Universities of Bern, Neuchâtel and Fribourg</span><span class="d">Thesis on validating ESG reports with social media sentiment analysis and machine learning.</span></span></li>
+          <li><span class="yrs">2012 – 2016</span><span><b>BTech in Information Technology</b><span class="org">Indian Institute of Information Technology, Allahabad</span><span class="d">Thesis on sentence unit detection.</span></span></li>
         </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <h3>Institute for Media Innovation | Research Engineer</h3>
-        <p>2017 – 2021 | Singapore</p>
+<style>
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,4vw,48px)}
+.grid2 h3{font-size:19px;margin-bottom:8px}
+.grid2 ul{list-style:none;margin:0;padding:0}
+.grid2 li{padding:8px 0;border-top:1px solid var(--rule)}
+.grid2 li:first-child{border-top:0;padding-top:0}
+.grid2 small{display:block;color:var(--mute);font-size:14px}
+.grid2 p{margin:0 0 10px;max-width:60ch}
+@media(max-width:640px){.grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="teaching">
+  <div class="wrap sgrid">
+    <h2>Teaching and service</h2>
+    <div class="grid2">
+      <div>
+        <h3>Teaching at KIT</h3>
         <ul>
-            <li>Developed natural language understanding capabilities for the social robot, Nadine.</li>
-            <li>Implemented ML algorithms and NLP techniques to optimize robot response accuracy.</li>
-            <li>Created modules to enhance humanoid-environment perception and interaction.</li>
+          <li>Artificial Intelligence in Service Systems<small>Generative AI applications and adoption, summer 2025</small></li>
+          <li>Artificial Intelligence in Service Systems<small>Winter 2024/25</small></li>
+          <li>Artificial Intelligence in Service Systems<small>Computer vision, summer 2024</small></li>
         </ul>
-
-        <h3>Simba Logistics, Shyplite | Software Developer</h3>
-        <p>2016 – 2017 | Delhi, India</p>
+      </div>
+      <div>
+        <h3>Thesis supervision</h3>
+        <p>I supervise master's theses on multi-modal AI. Students are welcome to email me with a transcript of records, a short CV and a few lines on their motivation.</p>
         <ul>
-            <li>Built robust back-end components and integrated third-party web services.</li>
-            <li>Collaborated with front-end developers, integrating their work with Node.js applications.</li>
+          <li><a href="https://dsi.win.kit.edu/theses_1338.php">Reliability-Weighted Fusion: Inference-Time Control of Multi-Modal Models under Heterogeneous Input Quality</a><small>Open master's thesis</small></li>
+          <li><a href="https://dsi.win.kit.edu/theses.php">All open theses in the Digital Service Innovation group</a></li>
         </ul>
-
-        <h3>Temasek Laboratories | Research Assistant</h3>
-        <p>2015 – 2016 | Singapore</p>
+      </div>
+      <div>
+        <h3>Service</h3>
         <ul>
-            <li>Conducted research on sentence unit detection using text-based features, using Conditional Random Fields (CRFs).</li>
+          <li>Reviewer<small>ACM CHI 2027, ACM FAccT 2027, AAAI, ICIS, CSCW, ECIS and IEEE RO-MAN</small></li>
+          <li>Session chair<small>ICSR and IEEE RO-MAN</small></li>
         </ul>
-    </section>
-
-    <section id="education" class="section">
-        <h2>Education</h2>
-        <h3>MS in Computer Science</h3>
-        <p>University of Bern, University of Neuchatel, and University of Fribourg | Jan 2024 | Switzerland</p>
-        <p>Thesis: Validation of ESG reports using Social Media Sentiment Analysis and Machine Learning Techniques</p>
-
-        <h3>Bachelor of Technology in Information Technology</h3>
-        <p>Indian Institute of Information Technology | Sep 2016 | Allahabad, India</p>
-    </section>
-
-    <section id="publications" class="section">
-        <h2>Publications</h2>
+      </div>
+      <div>
+        <h3>Awards</h3>
         <ul>
-            <li>Ramanathan, Mishra, N., N., Thalmann, N. (2019). Nadine humanoid social robotics platform. In Computer Graphics International Conference (pp. 490–496).</li>
-            <li>Mishra, N., Ramanathan, M., Satapathy, R., Cambria, E., Magnenat-Thalmann, N. (2019). Can a humanoid robot be part of the organizational workforce? A user study leveraging sentiment analysis. In 2019 28th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN) (pp. 1–7).</li>
-            <li>Baka, E., Vishwanath, A., Mishra, N., Vleioras, G., Thalmann, N. (2019). “Am I talking to a human or a robot?”: A preliminary study of human’s perception in human-humanoid interaction and its effects in cognitive and emotional states. In Computer Graphics International Conference (pp. 240–252).</li>
-            <li>Tulsulkar, G., Mishra, N., Thalmann, N., Lim, H.E., Lee, M.P., Cheng, S.K. (2021). Can a humanoid social robot stimulate the interactivity of cognitively impaired elderly? A thorough study based on computer vision methods. The Visual Computer, 37(12), 3019–3038.</li>
-            <li>Mishra, N., Tulsulkar, G., Li, H., Thalmann, N., Er, L.H., Ping, L.M., Khoong, C.S. (2021). Does elderly enjoy playing bingo with a robot? A case study with the humanoid robot Nadine. In Computer Graphics International Conference (pp. 491–503).</li>
-            <li>Bai, Z., Yao, N., Mishra, N., Chen, H., Wang, H., Magnenat-Thalmann, N. (2021). Enhancing Emotional Experience by Building Emotional Virtual Characters in VR Volleyball Games. Computer Animation and Virtual Worlds, e2008.</li>
-            <li>Mishra, N., Baka, E., Thalmann, N. (2021). Exploring Potential and Acceptance of Socially Intelligent Robot. In Intelligent Scene Modeling and Human-Computer Interaction (pp. 259–282).</li>
-            <li>Thalmann, N., Mishra, N., Tulsulkar, G. (2021). Nadine the Social Robot: Three Case Studies in Everyday Life. In International Conference on Social Robotics (pp. 107–116).</li>
-            <li>Jain, N., Mishra, N., Thalmann, N. (2021). A behavior model for improving realism in a VR team sport. In 2021 30th IEEE International Conference on Robot & Human Interactive Communication (RO-MAN) (pp. 349–355).</li>
-            <li>Bai, Z., Yao, N., Mishra, N., Chen, H., Wang, H., Thalmann, N. (2021). Play with Emotional Characters: Improving User Emotional Experience by A Data-driven Approach in VR Volleyball Games. In 2021 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW).</li>
-            <li>Mishra, N., Tulsulkar, G., Thalmann, N. (2022). Nadine robot in Elderly care to simulate recreational activity: Using computer vision and observations for analysis. In Human Computer Interaction International (HCII).</li>
-            <li>Baka, E., Mishra, N., Sylligardos, E., Thalmann, N. (2022). Social robots and Digital Humans as Job Interviewers: A study of humans’ reactions towards a more natural interaction. In Human Computer Interaction International (HCII).</li>
+          <li>Best Paper Award<small>HCI International 2022</small></li>
+          <li>Best Poster Award<small>IEEE VR 2021</small></li>
         </ul>
-    </section>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <section id="contact" class="section">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:nidhimishra2906@gmail.com">nidhimishra2906@gmail.com</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/nidhimishra/">linkedin.com/in/nidhimishra</a></p>
-        <p>Google Scholar: <a href="https://scholar.google.com/citations?user=j0WOPWcAAAAJ&hl=en">scholar.google.com</a></p>
-    </section>
-</div>
+<style>
+.cl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 28px;margin:0}
+.cl dt{color:var(--mute)}
+.cl dd{margin:0;overflow-wrap:anywhere}
+.copy{margin-left:12px;background:none;border:0;padding:4px 0;font:500 14px Inter,system-ui,sans-serif;color:var(--acc);cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
+.copy:hover{text-decoration-color:currentColor}
+.cnote{max-width:60ch;margin-bottom:22px}
+.foot{border-top:1px solid var(--rule);padding-block:22px;color:var(--mute);font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:560px){.cl{grid-template-columns:minmax(0,1fr);gap:0}.cl dd{margin-bottom:12px}}
+</style>
+<section class="sec" id="contact">
+  <div class="wrap sgrid">
+    <h2>Contact</h2>
+    <div>
+      <p class="cnote">I am glad to hear from students looking for a master's thesis in multi-modal AI and from researchers working on human-AI interaction.</p>
+      <dl class="cl">
+        <dt>Email</dt><dd><a href="mailto:nidhi.mishra@kit.edu">nidhi.mishra@kit.edu</a><button class="copy" type="button" data-copy="nidhi.mishra@kit.edu">Copy</button></dd>
+        <dt>Personal</dt><dd><a href="mailto:nidhimishra2906@gmail.com">nidhimishra2906@gmail.com</a></dd>
+        <dt>Office</dt><dd>Karlsruhe Service Research Institute, Kaiserstraße 89, 76133 Karlsruhe, Germany</dd>
+        <dt>Profiles</dt><dd><a href="https://scholar.google.com/citations?user=j0WOPWcAAAAJ&amp;hl=en">Google Scholar</a>, <a href="https://www.linkedin.com/in/nidhimishra/">LinkedIn</a>, <a href="https://github.com/NidhiMishra">GitHub</a>, <a href="https://dsi.win.kit.edu/team_1089.php">KIT profile</a></dd>
+        <dt>CV</dt><dd><a href="Nidhi_Mishra_CV.pdf">Download CV (PDF, two pages)</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><span>© 2026 Nidhi Mishra</span><span>Updated December 2026</span></div></footer>
 
-<footer>
-    <p>&copy; 2024 Nidhi Mishra. All rights reserved.</p>
-</footer>
+<script>
+{
+  const RM=matchMedia('(prefers-reduced-motion: reduce)');
 
+  /* publication filter */
+  const chips=[...document.querySelectorAll('.tab')];
+  const items=[...document.querySelectorAll('.plist li')];
+  const years=[...document.querySelectorAll('.year')];
+  const has=(li,f)=>f==='all'||li.dataset.t.split(' ').includes(f);
+  chips.forEach(c=>{c.querySelector('.n').textContent=items.filter(li=>has(li,c.dataset.f)).length});
+  document.getElementById('ptotal').textContent=items.length;
+  const apply=f=>{
+    chips.forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.f===f)));
+    items.forEach(li=>{li.hidden=!has(li,f)});
+    years.forEach(y=>{y.hidden=!y.querySelector('li:not([hidden])')});
+    let first=true;years.forEach(y=>{y.style.borderTop=(!y.hidden&&first)?'0':'';if(!y.hidden)first=false});
+  };
+  chips.forEach(c=>c.addEventListener('click',()=>{
+    apply(c.dataset.f);
+    if(RM.matches)return;
+    let i=0;items.forEach(li=>{if(!li.hidden&&li.animate)li.animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:420,delay:Math.min(i++,10)*35,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})});
+  }));
+  apply('all');
+
+  /* copy buttons */
+  document.addEventListener('click',async e=>{
+    const b=e.target.closest('[data-copy]');if(!b)return;
+    const label0=b.dataset.l||(b.dataset.l=b.textContent);
+    try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(err){b.textContent='Copy failed'}
+    setTimeout(()=>{b.textContent=label0},2000);
+  });
+
+  /* citations: copy a reference or open BibTeX for each paper */
+  const META={
+    '10.5445/IR/1000185981':['inproceedings','Proceedings of the 46th International Conference on Information Systems (ICIS 2025)'],
+    '10.1109/CBI62504.2024.00018':['inproceedings','2024 IEEE 26th Conference on Business Informatics (CBI)','70--79'],
+    '10.1016/j.vrih.2022.08.003':['article','Virtual Reality & Intelligent Hardware','393--405','4','5'],
+    '10.1007/978-3-031-05654-3_3':['inproceedings','Human Aspects of IT for the Aged Population, HCII 2022','29--51'],
+    '10.1007/978-3-031-05409-9_34':['inproceedings','Human-Computer Interaction, HCII 2022','455--474'],
+    '10.1007/s00371-021-02242-y':['article','The Visual Computer','3019--3038','37','12'],
+    '10.1007/978-3-030-89029-2_38':['inproceedings','Advances in Computer Graphics, CGI 2021','491--503'],
+    '10.1007/978-3-030-90525-5_10':['inproceedings','Social Robotics, ICSR 2021','107--116'],
+    '10.1007/978-3-030-71002-6_15':['incollection','Intelligent Scene Modeling and Human-Computer Interaction','259--282'],
+    '10.1002/cav.2008':['article','Computer Animation and Virtual Worlds','e2008','32','3-4'],
+    '10.1109/RO-MAN50785.2021.9515443':['inproceedings','2021 30th IEEE International Conference on Robot & Human Interactive Communication (RO-MAN)','349--355'],
+    '10.1109/VRW52623.2021.00111':['inproceedings','2021 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)','458--459'],
+    '10.1109/RO-MAN46459.2019.8956349':['inproceedings','2019 28th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)'],
+    '10.1007/978-3-030-22514-8_20':['inproceedings','Advances in Computer Graphics, CGI 2019','240--252'],
+    '10.1007/978-3-030-22514-8_49':['inproceedings','Advances in Computer Graphics, CGI 2019','490--496']
+  };
+  const fold=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'');
+  const tex=x=>x.replace(/&/g,'\\&');
+  items.forEach(li=>{
+    const a=li.querySelector('.pt'),doi=a.getAttribute('href').replace(/^https?:\/\/doi\.org\//,''),m=META[doi];
+    if(!m)return;
+    const [type,venue,pages='',vol='',num='']=m;
+    const year=li.closest('.year').querySelector('.yr').textContent.trim(),title=a.textContent.trim();
+    const au=li.querySelector('.au').textContent.replace(/\*/g,'').split(',').map(x=>x.trim()).filter(Boolean).map(n=>{const w=n.split(' ');let i=0;while(i<w.length-1&&/\.$/.test(w[i]))i++;return{ini:w.slice(0,i).join(' '),last:w.slice(i).join(' ')}});
+    const key=fold(au[0].last.split(' ').pop()).toLowerCase().replace(/[^a-z]/g,'')+year+((fold(title).toLowerCase().match(/[a-z]{4,}/)||[''])[0]);
+    const fields=[['author',au.map(x=>x.last+', '+x.ini).join(' and ')],['title','{'+tex(title)+'}'],[type==='article'?'journal':'booktitle',tex(venue)],['year',year],['volume',vol],['number',num],['pages',pages],['doi',doi]].filter(f=>f[1]);
+    const bib='@'+type+'{'+key+',\n'+fields.map(([k,v])=>'  '+k+' = {'+v+'}').join(',\n')+'\n}';
+    const ref=au.map(x=>x.last+', '+x.ini).join(', ')+' ('+year+'). '+title+'. '+venue+(vol?', '+vol+(num?'('+num+')':''):'')+(pages?', '+pages.replace('--','–'):'')+'. https://doi.org/'+doi;
+    const row=document.createElement('div');row.className='acts';
+    const c1=document.createElement('button');c1.type='button';c1.className='act';c1.textContent='Copy citation';c1.dataset.copy=ref;
+    const c2=document.createElement('button');c2.type='button';c2.className='act';c2.textContent='BibTeX';c2.setAttribute('aria-expanded','false');
+    const panel=document.createElement('div');panel.className='bibbox';panel.hidden=true;
+    const pre=document.createElement('pre');pre.textContent=bib;
+    const c3=document.createElement('button');c3.type='button';c3.className='act';c3.textContent='Copy BibTeX';c3.dataset.copy=bib;
+    panel.append(pre,c3);row.append(c1,c2);li.append(row,panel);
+    c2.addEventListener('click',()=>{const open=panel.hidden;panel.hidden=!open;c2.setAttribute('aria-expanded',String(open));if(open&&!RM.matches&&panel.animate)panel.animate([{opacity:0,transform:'translateY(-6px)'},{opacity:1,transform:'none'}],{duration:260,easing:'ease-out'})});
+  });
+
+
+  /* current section in the top bar */
+  const navs=[...document.querySelectorAll('.links a')];
+  const secmap=new Map(navs.map(a=>[document.querySelector(a.getAttribute('href')),a]));
+  secmap.set(document.querySelector('.intro'),null);
+  const nbar=document.querySelector('.nbar');let cur=null;
+  const mark=a=>{cur=a;navs.forEach(l=>{const on=l===a;l.classList.toggle('on',on);if(on)l.setAttribute('aria-current','location');else l.removeAttribute('aria-current')});if(!a){nbar.style.width='0px';return}nbar.style.width=(a.offsetWidth-16)+'px';nbar.style.transform=`translateX(${a.offsetLeft+8}px)`};
+  addEventListener('resize',()=>mark(cur));
+  const sio=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)mark(secmap.get(e.target))},{rootMargin:'-35% 0px -60% 0px'});
+  secmap.forEach((a,s)=>{if(s)sio.observe(s)});
+
+  /* figure under the intro: text, image and audio flow into one output; the image drifts in and out of disagreement */
+  const fig=document.getElementById('fig'),cv=fig.querySelector('canvas'),ctx=cv.getContext('2d');
+  const dis=document.getElementById('dis'),disv=document.getElementById('disv'),again=document.getElementById('again');
+  let W=0,H=0,G=null,C={},run=false,raf=0,seen=true,manual=false,shown=-1;
+  const t0=performance.now(),now=()=>(performance.now()-t0)/1000;
+  const probe=v=>{const e=document.createElement('i');e.style.color=`var(${v})`;fig.appendChild(e);const c=getComputedStyle(e).color;e.remove();return c};
+  const showV=v=>{if(v===shown)return;shown=v;dis.value=v;disv.textContent=v+'%';dis.style.setProperty('--v',v+'%')};
+  const build=()=>{
+    W=fig.clientWidth;H=fig.clientHeight;
+    if(W<60||H<60){G=null;return}
+    const dpr=Math.min(window.devicePixelRatio||1,2);
+    cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+    C={ink:probe('--ink'),mute:probe('--mute'),acc:probe('--acc')};
+    const sm=W<560,x0=sm?50:66,xs=W*(sm?.58:.6),Lr=xs-x0,P=Math.ceil((Lr+60)/40)*40;
+    let seed=7;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+    const text=[];for(let x=0;;){const w=8+r()*26;if(x+w>P-6)break;text.push([x,w,.3+r()*.45]);x+=w+(r()<.15?14:5)}
+    const pix=[];for(let x=0;x<P;x+=8)pix.push([x,.18+r()*.45,.18+r()*.45]);
+    const aud=[];for(let x=0,i=0;x<P;x+=5,i++)aud.push([x,3+r()*18*(.4+.6*Math.abs(Math.sin(i*.19))),r()*6.3]);
+    const nx=W*(sm?.72:.75);
+    G={sm,x0,xs,Lr,P,nx,ny:H*.5,ax:W*(sm?.84:.87),ly:[H*.2,H*.5,H*.8],dA:x0+Lr*.42,dB:x0+Lr*.7,cx:(xs+nx)/2,text,pix,aud,v:sm?16:22};
+  };
+  const rr=(x,y,w,h,rad)=>{ctx.beginPath();if(rad&&ctx.roundRect)ctx.roundRect(x,y,w,h,rad);else ctx.rect(x,y,w,h);ctx.fill()};
+  const bez=(i,u)=>{const g=G,a=1-u,x0=g.xs+6,y0=g.ly[i],x3=g.nx-9,y3=g.ny;return[a*a*a*x0+3*a*a*u*g.cx+3*a*u*u*g.cx+u*u*u*x3,a*a*a*y0+3*a*a*u*y0+3*a*u*u*y3+u*u*u*y3]};
+  const txt=(t,x,y,col,al,op,font)=>{ctx.globalAlpha=op;ctx.font=font||'13px Inter,system-ui,sans-serif';ctx.textAlign=al;ctx.fillStyle=col;ctx.fillText(t,x,y);ctx.globalAlpha=1};
+  const frame=t=>{
+    const g=G;if(!g)return;
+    ctx.clearRect(0,0,W,H);
+    const auto=!manual&&!RM.matches,amp=auto?.55+.45*Math.cos(t*.6):dis.value/100;
+    if(auto)showV(Math.round(amp*100));
+    const o=(t*g.v)%g.P,conf=Math.round(95-45*amp);
+    const fade=p=>Math.max(0,Math.min(1,p/30,(g.Lr-p)/50));
+    ctx.fillStyle=C.ink;
+    for(const [x,w,a] of g.text){const p=(x+o)%g.P;if(p>=g.Lr)continue;const f=fade(p+w/2);if(f<=0)continue;ctx.globalAlpha=a*f;rr(g.x0+p,g.ly[0]-1.5,Math.min(w,g.Lr-p),3,1.5)}
+    for(const c of g.pix){
+      const p=(c[0]+o)%g.P;if(p>=g.Lr-6)continue;const f=fade(p+3);if(f<=0)continue;
+      const X=g.x0+p,m=X+3,b=(m>g.dA&&m<g.dB?Math.sin((m-g.dA)/(g.dB-g.dA)*Math.PI):0)*amp,hot=b>.04;
+      ctx.fillStyle=hot?C.acc:C.ink;
+      ctx.globalAlpha=(hot?.9:c[1])*f;rr(X,g.ly[1]-7-b*12,6,6,0);
+      ctx.globalAlpha=(hot?.9:c[2])*f;rr(X,g.ly[1]+1-b*12,6,6,0);
+    }
+    ctx.fillStyle=C.ink;
+    for(const [x,h0,ph] of g.aud){const p=(x+o)%g.P;if(p>=g.Lr-2)continue;const f=fade(p);if(f<=0)continue;const h=h0*(.65+.35*Math.sin(t*3.2+ph));ctx.globalAlpha=.5*f;rr(g.x0+p,g.ly[2]-h/2,1.6,h,0)}
+    ctx.globalAlpha=1;ctx.strokeStyle=C.mute;ctx.lineWidth=1.2;
+    g.ly.forEach(y=>{ctx.beginPath();ctx.moveTo(g.xs+6,y);ctx.bezierCurveTo(g.cx,y,g.cx,g.ny,g.nx-9,g.ny);ctx.stroke()});
+    const dur=2.2;
+    g.ly.forEach((y,i)=>{
+      const u=((t+i*.73)/dur)%1,[bx,by]=bez(i,u);
+      ctx.fillStyle=i==1&&amp>.6?C.acc:C.ink;ctx.beginPath();ctx.arc(bx,by,2.4,0,7);ctx.fill();
+      const age=u*dur;if(age<1.2){ctx.globalAlpha=.3*(1-age/1.2);ctx.strokeStyle=C.mute;ctx.lineWidth=1;ctx.beginPath();ctx.arc(g.nx,g.ny,12+age*16,0,7);ctx.stroke();ctx.globalAlpha=1}
+    });
+    ctx.lineWidth=2;ctx.strokeStyle=C.mute;ctx.globalAlpha=.25;ctx.beginPath();ctx.arc(g.nx,g.ny,11,0,7);ctx.stroke();ctx.globalAlpha=1;
+    ctx.strokeStyle=C.acc;ctx.beginPath();ctx.arc(g.nx,g.ny,11,-Math.PI/2,-Math.PI/2+conf/100*Math.PI*2);ctx.stroke();
+    ctx.fillStyle=C.ink;ctx.beginPath();ctx.arc(g.nx,g.ny,5,0,7);ctx.fill();
+    ctx.strokeStyle=C.mute;ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(g.nx+17,g.ny);ctx.lineTo(g.ax,g.ny);ctx.moveTo(g.ax-6,g.ny-4);ctx.lineTo(g.ax,g.ny);ctx.lineTo(g.ax-6,g.ny+4);ctx.stroke();
+    const u2=(t/1.4)%1;ctx.fillStyle=C.ink;ctx.beginPath();ctx.arc(g.nx+17+(g.ax-8-g.nx-17)*u2,g.ny,2.4,0,7);ctx.fill();
+    ['Text','Image','Audio'].forEach((n,i)=>txt(n,0,g.ly[i]+4,C.mute,'left',1));
+    txt(g.sm?'conflict':'disagreement',(g.dA+g.dB)/2,g.ly[1]+24,C.acc,'center',Math.max(0,Math.min(1,(amp-.15)/.4)));
+    txt(g.sm?'Output':'Model output',g.nx+17,g.ny+22,C.mute,'left',1);
+    txt(g.sm?`${conf}%`:`confidence ${conf}%`,g.nx+17,g.ny+39,C.mute,'left',1);
+    txt(g.sm?'Person':'Decision',W,g.ny+4,C.ink,'right',1,'500 13px Inter,system-ui,sans-serif');
+  };
+  const loop=()=>{frame(now());raf=requestAnimationFrame(loop)};
+  const sync=()=>{
+    const want=!RM.matches&&seen&&!document.hidden&&!!G;
+    if(want&&!run){run=true;raf=requestAnimationFrame(loop)}
+    if(!want&&run){run=false;cancelAnimationFrame(raf)}
+  };
+  const redraw=()=>{build();if(!run)frame(RM.matches?0:now());sync()};
+  dis.addEventListener('input',()=>{manual=true;again.hidden=RM.matches;shown=-1;showV(+dis.value);if(!run)frame(RM.matches?0:now())});
+  again.addEventListener('click',()=>{manual=false;again.hidden=true});
+  const fro=new ResizeObserver(redraw);fro.observe(fig);
+  const fio=new IntersectionObserver(es=>{seen=es[0].isIntersecting;sync()});fio.observe(fig);
+  document.addEventListener('visibilitychange',sync);
+  if(RM.addEventListener)RM.addEventListener('change',redraw);
+  const darkq=matchMedia('(prefers-color-scheme: dark)');if(darkq.addEventListener)darkq.addEventListener('change',redraw);
+  const tmo=new MutationObserver(redraw);tmo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  if(document.fonts)document.fonts.ready.then(()=>{if(!run)frame(RM.matches?0:now())});
+
+  /* career timeline */
+  const T0=2012,T1=2027.7,NOW=2026.95;
+  const pos=y=>(y-T0)/(T1-T0)*100;
+  const rows=[
+    {k:'Education',c:'edu',s:[['BTech, IIIT Allahabad',2012.6,2016.6],['MSc, Switzerland',2021.0,2024.05],['PhD, KIT',2024.35,2027.5,1]]},
+    {k:'Research',c:'res',s:[['Temasek Labs',2015.0,2016.4],['NTU Singapore',2017.0,2021.4],['IBM Research',2024.4,NOW]]},
+    {k:'Industry',c:'ind',s:[['Shyplite',2016.6,2017.4],['Kyndryl',2022.25,2024.1]]}
+  ];
+  const tl=document.getElementById('tl');
+  tl.innerHTML=rows.map(r=>`<div class="trow"><span class="tk">${r.k}</span><div class="track">${r.s.map(([n,a,b,fut])=>{
+    const cut=fut?`;--cut:${((NOW-a)/(b-a)*100).toFixed(1)}%`:'';
+    return `<span class="seg ${r.c}${fut?' fut':''}" style="left:${pos(a).toFixed(2)}%;width:${(pos(b)-pos(a)).toFixed(2)}%;--d:${(pos(a)/100).toFixed(3)}${cut}" title="${n}"><i>${n}</i></span>`;
+  }).join('')}</div></div>`).join('')
+  +`<div class="trow axis"><span class="tk"></span><div class="track">${[2012,2015,2018,2021,2024,2027].map(y=>`<span class="tick" style="left:${pos(y).toFixed(2)}%">${y}</span>`).join('')}</div></div>`
+  +`<div class="nowl" style="--p:${(pos(NOW)/100).toFixed(4)}"><span>now</span></div>`;
+  const fit=()=>tl.querySelectorAll('.seg i').forEach(i=>{i.style.visibility='';if(i.scrollWidth>i.clientWidth+1)i.style.visibility='hidden'});
+  const tlro=new ResizeObserver(fit);tlro.observe(tl);
+
+  /* scroll reveals where the browser has no scroll-driven animations */
+  if(!RM.matches&&!(window.CSS&&CSS.supports&&CSS.supports('animation-timeline: view()'))&&'IntersectionObserver' in window){
+    const rvo=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');rvo.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.lead,.nlist li,.two>div,.earlier,.kv>div,.year,.xl li,.grid2>div,.cl,.cnote').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('rv');rvo.observe(el)}});
+    tl.classList.add('rvt');rvo.observe(tl);
+  }
+}
+</script>
 </body>
 </html>
